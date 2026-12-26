@@ -3,11 +3,11 @@ public:
     int minEatingSpeed(vector<int>& piles, int h) {
         int l=1, r=INT_MIN;
         int n=piles.size();
-        int ans=-1;
+        
         for(int i=0; i<n; i++){
             r=max(r, piles[i]);
         }
-
+        int ans=r;
         while(l<=r){
             int m=l+(r-l)/2;
             long long hrs=0;

@@ -1,7 +1,7 @@
 class Solution {
 public:
     string kthDistinct(vector<string>& arr, int k) {
-        map<string, int> hash;
+        unordered_map<string, int> hash;
 
         for(auto a: arr){
             hash[a]++;

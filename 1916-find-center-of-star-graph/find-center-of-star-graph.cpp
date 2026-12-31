@@ -1,21 +1,9 @@
 class Solution {
 public:
     int findCenter(vector<vector<int>>& edges) {
-        unordered_map<int, int> hash;
+        if(edges[0][0]==edges[1][1] || edges[0][0]==edges[1][0])
+        return edges[0][0];
 
-        for(auto a: edges){
-            hash[a[0]]++;
-            hash[a[1]]++;
-        }
-
-        int mx=0, mxN=0;
-        for(auto [k,v]: hash){
-            if(mx<v){
-                mxN=k;
-                mx=v;
-            }
-        }
-
-        return mxN;
+        return edges[0][1];
     }
 };
